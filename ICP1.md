@@ -7,12 +7,11 @@
 <ol>
 <li>Python 2 and 3 have incompatible libraries. Older libraries written for python2 are incompatible in python3 and vice versa.</li>
 <li>Print statement in python 2 is modified to print function in python 3</li>
-<li>Integer division in python 2 is stictly typed. Integer/integer gives integer.</li>
-<li>Python 3 extensively support unicode</li></ol>
+<li>Integer division in python 2 is strictly typed. Integer/integer gives integer.</li>
+<li>Python 3 extensively supports unicode</li></ol>
 <br>
 <h4>2. Input the string “Python” as a list of characters from console, delete at least 2 characters, reverse the resultant          
 string and print it:</h4>
-<br>
 <br>Below is the screenshot of output:<br><br>
 <img src="https://github.com/Lohithayenugu/Python-DL/blob/master/ICP1/1.PNG"/>
 <br><br>
