@@ -12,16 +12,16 @@
 </p>
 <br>
 <br>Below is the screenshot of output:<br><br>
-<img src="https://github.com/Lohithayenugu/Python-DL/blob/master/ICP1/1.PNG"/>
+<img src="https://github.com/Lohithayenugu/Python-DL/blob/master/ICP2/1.PNG"/>
 <br><br>
 <h4>2. Write a program that returns every other char of a given string starting with first using a function named “string_alternative”:</h4>
 <p>Created a function "string_alternative" and a for loop to traverse the entire string</p>
 <br>Below is the screenshot of output:<br><br>
-<img src="https://github.com/Lohithayenugu/Python-DL/blob/master/ICP1/1.PNG"/>
+<img src="https://github.com/Lohithayenugu/Python-DL/blob/master/ICP2/2.PNG"/>
 <br><br>
 
 <h4>3. Write a python program to find the word count in a file for each line and then print the output.Finally store the output back to the file </h4></br>
-<p>For each line in the file, for each word, we are checking the dictionary. If an entry is found, we are incrementing the corresponding key value else a new entry is added to the dictionary.
+<p>For each line in the file, for each word, we are checking the dictionary. If an entry is found, we are incrementing the corresponding key value else a new entry is added to the dictionary. Each entry in the dictionary is written to the output file.
 <br>Below is the screenshot of output:<br><br>
-<img src="https://github.com/Lohithayenugu/Python-DL/blob/master/ICP1/2.PNG"/>
+<img src="https://github.com/Lohithayenugu/Python-DL/blob/master/ICP2/3.PNG"/>
 <br>
