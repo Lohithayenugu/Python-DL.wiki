@@ -12,14 +12,14 @@
 <br>
 <h4>2. Input the string “Python” as a list of characters from console, delete at least 2 characters, reverse the resultant          
 string and print it:</h4>
-<br><br>
+<br>
 <br>Below is the screenshot of output:<br><br>
-<img src="https://github.com/Boyapatiramya/WEB/blob/master/ICP4/images1/todo1.png?raw=true"/>
+<img src="https://github.com/Lohithayenugu/Python-DL/blob/master/ICP1/1.PNG"/>
 <br><br>
 
 <h4>3. Write a program that accepts a sentence and replace each occurrence of ‘python’ with ‘pythons’ without using 
 regex </h4></br>
 
 <br>Below is the screenshot of output:<br><br>
-<img src="https://github.com/Boyapatiramya/WEB/blob/master/ICP4/images1/cal1.png"/>
+<img src="https://github.com/Lohithayenugu/Python-DL/blob/master/ICP1/2.PNG"/>
 <br>
