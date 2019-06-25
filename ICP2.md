@@ -10,7 +10,6 @@
 <li>List comprehensions</li>
 </ol>
 </p>
-<br>
 <br>Below is the screenshot of output:<br><br>
 <img src="https://github.com/Lohithayenugu/Python-DL/blob/master/ICP2/1.PNG"/>
 <br><br>
@@ -21,7 +20,8 @@
 <br><br>
 
 <h4>3. Write a python program to find the word count in a file for each line and then print the output.Finally store the output back to the file </h4></br>
-<p>For each line in the file, for each word, we are checking the dictionary. If an entry is found, we are incrementing the corresponding key value else a new entry is added to the dictionary. Each entry in the dictionary is written to the output file.
-<br>Below is the screenshot of output:<br><br>
+<p>For each line in the file, for each word, we are checking the dictionary. If an entry is found, we are incrementing the corresponding key value else a new entry is added to the dictionary. Each entry in the dictionary is written to the output file.</p>
+<br>
+Below is the screenshot of output:<br><br>
 <img src="https://github.com/Lohithayenugu/Python-DL/blob/master/ICP2/3.PNG"/>
 <br>
