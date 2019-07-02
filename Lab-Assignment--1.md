@@ -2,35 +2,38 @@
 
 *Team Members:*
 
-Rahul Dhamerla: 8
+Aparna Manda: 23
 
-Ramya Boyapati: 6
+Lohitha Yenugu: 43
 
-*Youtube:* 
+*Youtube Link:* 
 
-*Introduction:* This lab assignment focus on to make one familiar with python and machine learning algorithms. AI is a sort of man-made consciousness (AI) that furnishes PCs with the capacity to learn without being expressly modified. AI centers around the advancement of Computer Programs that can change when presented to new information.
+*Introduction:* This lab assignment focuses on Python programming, implementing object-oriented concepts, and building machine learning models using Scikit-Learn library. In this assignment, we analyzed various datasets using Classification, Regression and Clustering algorithms.
 
-*Objective:* To implement below concepts:
+*Objective:* To implement below tasks:
 
-1. Lists, Tuples, Sets and Dictionaries
+1. Lists, Tuples, Sets, and Dictionaries
 2. String Operations.
 3. Inheritance
-4. Multiple Regression
-5. Naive Bayes, SVM and KNN implementation
+4. Multiple Linear Regression
+5. Naive Bayes, SVM, and KNN implementation
 6. K-Means Clustering.
 
 *Requirements:*
 
 1. PyCharm IDE
 2. Python 3.7
+3. Anaconda Interpreter
 
 *Approaches/Methods:*
  
-1. Dynamic input method was used but not the static one's.
+1. Input is taken dynamically from the user.
 
-2. Used numpy and pandas dataframe for data cleaning.
+2. Numpy and pandas packages are imported for data cleaning.
 
-3. Performed RMSE and R2 calculation for evaluating classification algorithms.
+3.Performed EDA for all the machine learning tasks before building the model.
+
+4. Performed RMSE and R2 calculation for evaluating classification algorithms, Silhoutte scores for evaluating clustering algorithms.
 
 *WorkFlow:*
 
@@ -78,7 +81,7 @@ d. Create instances of all classes and show the relationship between them
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/3.4.PNG)
 
-*Task-4:* Create Multiple Regression by choosing a dataset of your choice (again beforeevaluating, clean the data set with the EDA learned in the class). Evaluate the model using RMSE and R2 and also report if you saw any improvement before and after the EDA.
+*Task-4:* Create Multiple Regression by choosing a dataset of your choice (again before evaluating, clean the data set with the EDA learned in the class). Evaluate the model using RMSE and R2 and also report if you saw any improvement before and after the EDA.
 
 *Code:*
 
