@@ -103,8 +103,6 @@ d. Create instances of all classes and show the relationship between them
 
 ![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/4-2.PNG)
 
-![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/4-1.PNG)
-
 *Task-5:* Pick any dataset from the dataset sheet in the class sheet or online which includes both numeric and non-numeric features. 
 
 a. Perform exploratory data analysis on the data set (like Handling null values, removing the features not correlated to the target class, encoding the categorical features, ...) 
