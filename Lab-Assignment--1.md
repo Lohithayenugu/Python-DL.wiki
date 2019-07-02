@@ -33,11 +33,11 @@ Lohitha Yenugu: 43
 
 3.Performed EDA for all the machine learning tasks before building the model.
 
-4. Performed RMSE and R2 calculation for evaluating classification algorithms, Silhoutte scores for evaluating clustering algorithms.
+4. Performed RMSE and R2 calculation for evaluating classification algorithms, Silhouette scores for evaluating clustering algorithms.
 
 *WorkFlow:*
 
-*Task-1:* Create a dictionary with keys as names and values as list of (subjects, marks)in sorted order with the given data.
+*Task-1:* Create a dictionary with keys as names and values as a list of (subjects, marks)in sorted order with the given data.
 
 *Code:*
 
@@ -59,7 +59,7 @@ Lohitha Yenugu: 43
 
 *Task-3:* Write a python program to create the following management systems. 
 
-1. Airline Booking Reservation System (e.g. classes Flight, Person, Employee, Passenger etc.)
+1. Airline Booking Reservation System (e.g. classes Flight, Person, Employee, Passenger, etc.)
 
 *Prerequisites:* 
 
@@ -83,6 +83,8 @@ d. Create instances of all classes and show the relationship between them
 
 *Task-4:* Create Multiple Regression by choosing a dataset of your choice (again before evaluating, clean the data set with the EDA learned in the class). Evaluate the model using RMSE and R2 and also report if you saw any improvement before and after the EDA.
 
+**Observations:** After applying EDA(removing the null values and dropping non-correlated features), we saw that R2 value is increased slightly and RMSE valued is decreased. 
+
 *Code:*
 
 ![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/4-1.PNG)
@@ -97,7 +99,9 @@ d. Create instances of all classes and show the relationship between them
 
 a. Perform exploratory data analysis on the data set (like Handling null values, removing the features not correlated to the target class, encoding the categorical features, ...) 
 
-b. Apply the three classification algorithms Naïve Baye’s, SVM and KNN on the chosen data set and report which classifier gives better result.
+b. Apply the three classification algorithms Naïve Baye’s, SVM and KNN on the chosen data set and report which classifier gives a better result.
+
+**Observation:** For the iris dataset, SVM classifier gave a better result.
 
 *Code:*
 
@@ -112,6 +116,8 @@ b. Apply the three classification algorithms Naïve Baye’s, SVM and KNN on the
 a. Report which K is the best using the elbow method.
 
 b. Evaluate with silhouette score or other scores relevant for unsupervised approaches (before applying clustering clean the data set with the EDA learned in the class)
+
+**Observations:** For the diamonds dataset, using the elbow method, the optimal K is taken as 3.    
 
 *Code:*
 
@@ -135,4 +141,4 @@ b. Evaluate with silhouette score or other scores relevant for unsupervised appr
 
 *Conclusion:*
 
-We have understood and implemented the above mentioned concepts and created multiple regression and evaluated R2 and RMSE scores and classified trained models like Naive Baye's,SVM and KNN and applied kmeans clustering and plotted them.
+We have understood and implemented the above-mentioned concepts and created multiple regression and evaluated R2 and RMSE scores and classified trained models like Naive Baye's, SVM and KNN and applied K-means clustering and plotted them.
