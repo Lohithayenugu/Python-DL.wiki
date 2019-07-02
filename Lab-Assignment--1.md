@@ -85,7 +85,13 @@ d. Create instances of all classes and show the relationship between them
 
 *Code:*
 
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/4-1.PNG)
+
 *Output:*
+
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/4-2.PNG)
+
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/4-1.PNG)
 
 *Task-5:* Pick any dataset from the dataset sheet in the class sheet or online which includes both numeric and non-numeric features. 
 
@@ -95,7 +101,11 @@ b. Apply the three classification algorithms Naïve Baye’s, SVM and KNN on the
 
 *Code:*
 
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/5-1.PNG)
+
 *Output:*
+
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/5-2.PNG)
 
 *Task-6:* Choose any dataset of your choice. Apply K-means on the dataset and visualize the clusters using matplotlib or seaborn.
 
@@ -105,17 +115,23 @@ b. Evaluate with silhouette score or other scores relevant for unsupervised appr
 
 *Code:*
 
-![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/6.1.PNG)
-
-![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/6.2.PNG)
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/6-1.PNG)
 
 *Output:*
 
-![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/6.3.PNG)
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/6-2.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/6.4.PNG)
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/6-3.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/6.5.PNG)
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/6-4.PNG)
+
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/6-5.PNG)
+
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/6-6.PNG)
+
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/6-7.PNG)
+
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/6-8.PNG)
 
 *Conclusion:*
 
