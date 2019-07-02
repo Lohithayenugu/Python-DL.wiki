@@ -41,13 +41,13 @@ Lohitha Yenugu: 43
 
 *Output:*
 
-![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/1-1.PNG)
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/1-1.jpeg)
 
 *Task-2:* Given a string, find the longest substrings without repeating characters along with the length as a tuple.
 
 *Output:*
 
-![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/2-1.PNG)
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/2-1.jpeg)
 
 *Task-3:* Write a python program to create the following management systems. 
 
@@ -65,31 +65,31 @@ d. Create instances of all classes and show the relationship between them
 
 *Code:*
 
-![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-1.PNG)
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-1.jpeg)
 
 *Output:*
 
-![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-2.PNG)
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-2.jpeg)
 
-![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-3.PNG)
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-3.jpeg)
 
-![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-4.PNG)
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-4.jpeg)
 
-![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-5.PNG)
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-5.jpeg)
 
-![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-6.PNG)
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-6.jpeg)
 
-![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-7.PNG)
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-7.jpeg)
 
-![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-8.PNG)
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-8.jpeg)
 
-![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-9.PNG)
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-9.jpeg)
 
-![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-10.PNG)
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-10.jpeg)
 
-![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-11.PNG)
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-11.jpeg)
 
-![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-12.PNG)
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/Lab1/3-12.jpeg)
 
 *Task-4:* Create Multiple Regression by choosing a dataset of your choice (again before evaluating, clean the data set with the EDA learned in the class). Evaluate the model using RMSE and R2 and also report if you saw any improvement before and after the EDA.
 
