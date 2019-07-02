@@ -6,7 +6,7 @@ Aparna Manda: 23
 
 Lohitha Yenugu: 43
 
-*Youtube Link:* 
+*Youtube Link:* [Video Link](https://youtu.be/vuZ8n6RpbuM)
 
 *Introduction:* This lab assignment focuses on Python programming, implementing object-oriented concepts, and building machine learning models using Scikit-Learn library. In this assignment, we analyzed various datasets using Classification, Regression and Clustering algorithms.
 
