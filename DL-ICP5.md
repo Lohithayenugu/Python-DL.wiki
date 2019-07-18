@@ -14,17 +14,23 @@
 
 **Output:**
 
+**Task-1:**
+
 ![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/1.1.PNG)
 
 ![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/1.2.PNG)
 
 ![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/1.3.PNG)
 
+**Task-2:**
+
 ![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/2.1.PNG)
 
 ![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/2.2.PNG)
 
 ![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/2.3.PNG)
+
+**Task-3:**
 
 ![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/3.1.PNG)
 
