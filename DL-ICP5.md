@@ -16,19 +16,19 @@
 
 ![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/1.1.PNG)
 
-https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/1.2.PNG
+![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/1.2.PNG)
 
-https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/1.3.PNG
+![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/1.3.PNG)
 
-https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/2.1.PNG
+![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/2.1.PNG)
 
-https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/2.2.PNG
+![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/2.2.PNG)
 
-https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/2.3.PNG
+![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/2.3.PNG)
 
-https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/3.1.PNG
+![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/3.1.PNG)
 
-https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/3.2.PNG
+![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/3.2.PNG)
 
-https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/3.3.PNG
+![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/3.3.PNG)
 
