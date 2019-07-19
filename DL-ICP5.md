@@ -16,6 +16,8 @@
 
 **Task-1:**
 
+Here, we are saving the model and predicting the new text data whether it is positive, negative or neutral statement using the saved model.
+
 ![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/1.1.PNG)
 
 ![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/1.2.PNG)
@@ -24,6 +26,9 @@
 
 **Task-2:**
 
+GridSearch is used to find the optimal Parameters from the given set of grid parameters.
+
+
 ![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/2.1.PNG)
 
 ![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/2.2.PNG)
@@ -31,6 +36,9 @@
 ![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/2.3.PNG)
 
 **Task-3:**
+
+In this task, we are just reading the spam dataset and keeping the necessary columns and checking the loss and accuracy.
+Predicting whether the given text is spam or not.
 
 ![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/DeepLearning_SourceCode5/DeepLearning_SourceCode5/screenshots/3.1.PNG)
 
