@@ -5,6 +5,7 @@
 We have added 2 hidden layers of size 128 each to the encoder and decoder and then from the encoder, the compression factor will be parsed along with the encoded output to the decoder.
 
 Below is the screenshot of output of Task-1
+
 ![](https://github.com/Lohithayenugu/Python-DL/blob/master/DeepLearning_Lesson6/1-1.PNG?raw=true)
 
 *Task-2*
