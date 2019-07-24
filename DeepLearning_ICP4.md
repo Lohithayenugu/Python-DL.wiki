@@ -32,4 +32,4 @@ Below is the screenshot of output of Task-3
 Plot loss and accuracy using the history object
 
 Below is the screenshot of output of Task-4
-![](https://github.com/Lohithayenugu/Python-DL/blob/master/DeepLearning_Lesson6/1-2.PNG?raw=true)
+![](https://github.com/Lohithayenugu/Python-DL/blob/master/DeepLearning_Lesson6/1-2.jpeg?raw=true)
